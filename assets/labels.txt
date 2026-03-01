@@ -1,0 +1,3 @@
+0 Tomato_Bacterial_Spot
+1 Tomato_Early_Blight
+2 Tomato_Healthy
